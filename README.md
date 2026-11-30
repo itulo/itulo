@@ -23,6 +23,9 @@ Fixes for publicly reported issues in open-source projects:
 - [pollinations/pollinations#20348](https://github.com/pollinations/pollinations/pull/20348) (open): refuse trailing-dot localhost media URLs and follow redirects only when asked.
 - [cot-rs/cot#751](https://github.com/cot-rs/cot/pull/751) (open): upgrade lettre to 0.11.24 to fix SMTP command injection (RUSTSEC-2026-0561).
 - [exein-io/pulsar#467](https://github.com/exein-io/pulsar/pull/467) (open): upgrade lettre to 0.11.24 to fix SMTP command injection (RUSTSEC-2026-0561).
+- [CycloneDX/cyclonedx-rust-cargo#904](https://github.com/CycloneDX/cyclonedx-rust-cargo/pull/904) (open): anchor every branch of the hash value pattern so invalid digests fail `Bom::validate()`.
+- [CycloneDX/cyclonedx-gomod#810](https://github.com/CycloneDX/cyclonedx-gomod/pull/810) (open): strip the `deprecated_` prefix from SPDX license IDs so generated BOMs pass schema validation.
+- [spdx/tools-python#917](https://github.com/spdx/tools-python/pull/917) (open): use hex digit counts for BLAKE3 and MD6 checksums so valid digests are accepted.
 
 ## Projects
 
