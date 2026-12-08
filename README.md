@@ -14,16 +14,16 @@ Fixes for publicly reported issues in open-source projects:
 - [AtalayaLabs/OxiCloud#946](https://github.com/AtalayaLabs/OxiCloud/pull/946) (merged): treat uploaded XML types as scriptable and apply the same XSS headers on WebDAV ranged downloads.
 - [cot-rs/cot#751](https://github.com/cot-rs/cot/pull/751) (merged): upgrade lettre to 0.11.24 to fix SMTP command injection (RUSTSEC-2026-0561).
 - [exein-io/pulsar#467](https://github.com/exein-io/pulsar/pull/467) (merged): upgrade lettre to 0.11.24 to fix SMTP command injection (RUSTSEC-2026-0561).
+- [CycloneDX/cyclonedx-rust-cargo#904](https://github.com/CycloneDX/cyclonedx-rust-cargo/pull/904) (merged): anchor every branch of the hash value pattern so invalid digests fail `Bom::validate()`.
 - [depado/goploader#509](https://github.com/depado/goploader/pull/509) (closed): serve uploaded files with a safe Content-Type and `nosniff`, so an uploaded HTML file can't run on the site's origin.
 - [bdecentgmbh/moodle-format_designer#80](https://github.com/bdecentgmbh/moodle-format_designer/pull/80) (closed): escape stored custom activity titles and profile fields.
 - [nopSolutions/nopCommerce#8478](https://github.com/nopSolutions/nopCommerce/pull/8478) (closed): keep favicon and app-icon uploads inside the icons folder.
+- [open-gsd/gsd-core#6377](https://github.com/open-gsd/gsd-core/pull/6377) (closed): confine MCP state read/write tools to the project's `.planning/` folder.
 - [cupcakearmy/cryptgeon#226](https://github.com/cupcakearmy/cryptgeon/pull/226) (open): stop CLI downloads from writing outside the working directory through names like `../x`.
 - [rx-angular/rx-angular#1963](https://github.com/rx-angular/rx-angular/pull/1963) (open): keep ISR filesystem cache files inside the cache folder.
 - [assimp/assimp#7027](https://github.com/assimp/assimp/pull/7027) (open): reject glTF external buffer and image URIs that leave the asset directory.
 - [thoas/picfit#240](https://github.com/thoas/picfit/pull/240) (open): block private addresses when fetching user-supplied URLs.
-- [open-gsd/gsd-core#6377](https://github.com/open-gsd/gsd-core/pull/6377) (open): confine MCP state read/write tools to the project's `.planning/` folder.
 - [pollinations/pollinations#20348](https://github.com/pollinations/pollinations/pull/20348) (open): refuse trailing-dot localhost media URLs and follow redirects only when asked.
-- [CycloneDX/cyclonedx-rust-cargo#904](https://github.com/CycloneDX/cyclonedx-rust-cargo/pull/904) (open): anchor every branch of the hash value pattern so invalid digests fail `Bom::validate()`.
 - [CycloneDX/cyclonedx-gomod#810](https://github.com/CycloneDX/cyclonedx-gomod/pull/810) (open): strip the `deprecated_` prefix from SPDX license IDs so generated BOMs pass schema validation.
 - [spdx/tools-python#917](https://github.com/spdx/tools-python/pull/917) (open): use hex digit counts for BLAKE3 and MD6 checksums so valid digests are accepted.
 
