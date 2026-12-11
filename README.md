@@ -19,11 +19,11 @@ Fixes for publicly reported issues in open-source projects:
 - [bdecentgmbh/moodle-format_designer#80](https://github.com/bdecentgmbh/moodle-format_designer/pull/80) (closed): escape stored custom activity titles and profile fields.
 - [nopSolutions/nopCommerce#8478](https://github.com/nopSolutions/nopCommerce/pull/8478) (closed): keep favicon and app-icon uploads inside the icons folder.
 - [open-gsd/gsd-core#6377](https://github.com/open-gsd/gsd-core/pull/6377) (closed): confine MCP state read/write tools to the project's `.planning/` folder.
+- [pollinations/pollinations#20348](https://github.com/pollinations/pollinations/pull/20348) (closed): refuse trailing-dot localhost media URLs and follow redirects only when asked.
 - [cupcakearmy/cryptgeon#226](https://github.com/cupcakearmy/cryptgeon/pull/226) (open): stop CLI downloads from writing outside the working directory through names like `../x`.
 - [rx-angular/rx-angular#1963](https://github.com/rx-angular/rx-angular/pull/1963) (open): keep ISR filesystem cache files inside the cache folder.
 - [assimp/assimp#7027](https://github.com/assimp/assimp/pull/7027) (open): reject glTF external buffer and image URIs that leave the asset directory.
 - [thoas/picfit#240](https://github.com/thoas/picfit/pull/240) (open): block private addresses when fetching user-supplied URLs.
-- [pollinations/pollinations#20348](https://github.com/pollinations/pollinations/pull/20348) (open): refuse trailing-dot localhost media URLs and follow redirects only when asked.
 - [CycloneDX/cyclonedx-gomod#810](https://github.com/CycloneDX/cyclonedx-gomod/pull/810) (open): strip the `deprecated_` prefix from SPDX license IDs so generated BOMs pass schema validation.
 - [spdx/tools-python#917](https://github.com/spdx/tools-python/pull/917) (open): use hex digit counts for BLAKE3 and MD6 checksums so valid digests are accepted.
 
